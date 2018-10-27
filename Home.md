@@ -1,0 +1,1 @@
+This repository contains a library management system. This systems is used to track books, users and their loans.
